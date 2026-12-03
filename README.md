@@ -83,7 +83,7 @@ Encrypted traffic, policy enforcement, canary rollouts and request-level detail,
 >
 > ```bash
 > docker build -t tinyolly/python-base:latest -f docker/dockerfiles/Dockerfile.tinyolly-python-base docker/
-> k8s/04-rebuild+deploy-ui.sh
+> k8s/04-rebuild-ui.sh
 > ```
 
 ## Setup
@@ -91,7 +91,7 @@ Encrypted traffic, policy enforcement, canary rollouts and request-level detail,
 ```bash
 # 1. In the tinyolly repo: start the cluster and TinyOlly
 ./scripts/colima-up.sh && ./scripts/kind-up.sh
-k8s/02-deploy-tinyolly.sh
+k8s/01-deploy-tinyolly.sh
 
 # 2. In this repo
 ./01-deploy-istio.sh        # Istio ambient + the mesh-metrics collector
